@@ -20,8 +20,8 @@ classifiers = [
 dependencies = ["mcp[cli]>=1.3.0"]
 
 [project.urls]
-Homepage = "https://meok.ai/a2a"
-Repository = "https://github.com/CSOAI-ORG/meok-ap2-mandate-mcp"
+Homepage = "https://meok.ai"
+Repository = "https://github.com/Council-of-AI-CSOAI-org/csoai-ap2-mandate-mcp"
 
 [project.scripts]
 meok-ap2-mandate-mcp = "server:main"
